@@ -41,7 +41,7 @@ Para a investigação, foi reutilizada a infraestrutura desenvolvida no projeto 
 O laboratório é composto por uma máquina Windows 10 utilizada como host, onde está instalado o Splunk Enterprise, e uma máquina virtual Windows 10 denominada `SOC-WIN10`, onde estão instalados o Sysmon e o Splunk Universal Forwarder. O fluxo de coleta funciona da seguinte maneira:
 
 <div class="diagram">
-  <img src="{{ '/assets/images/diagrams/data-flow-PJR2.png' | relative_url }}"
+  <img src="{{ '/assets/Images/Screenshots windows-security-incident-investigation/Diagrams/data-flow-PJR2.svg' | relative_url }}"
        alt="Data Flow">
 </div>
 
@@ -50,7 +50,7 @@ Essa arquitetura permitiu reutilizar praticamente toda a infraestrutura criada n
 Não foi necessário instalar novamente o Splunk, configurar novamente o Universal Forwarder ou reconstruir a coleta de logs. O laboratório existente passou a funcionar como a infraestrutura de monitoramento utilizada durante a investigação.
 
 <div class="diagram">
-  <img src="{{ '/assets/images/diagrams/Architecture.png' | relative_url }}"
+  <img src="{{ '/assets/Images/Screenshots windows-security-incident-investigation/Diagrams/Architecture.svg' | relative_url }}"
        alt="SOC Monitoring Lab Architecture">
 </div>
 
